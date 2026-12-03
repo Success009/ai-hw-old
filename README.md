@@ -1,4 +1,4 @@
-# old-ai-hw
+# ai-hw-old
 
 Old, unmaintained project. No longer developed.
 
